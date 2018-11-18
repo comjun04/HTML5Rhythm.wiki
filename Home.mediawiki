@@ -1,5 +1,9 @@
 Welcome to the HTML5Rhythm wiki!
+
 ''italic''
+
 '''bold'''
+
 '''''italic and bold'''''
+
 <nowiki>''no wikitext''</nowiki>
